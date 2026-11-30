@@ -19,7 +19,7 @@ Durante seu turno, o jogador pode escolher entre quatro ações:
 - **1 - Atirar no oponente**
 - **2 - Atirar em si mesmo**
 - **3 - Usar item**
-- **3 - Ver itens do oponente**
+- **4 - Ver itens do oponente**
 
 Ao escolher usar um item, o jogador pode selecionar um dos itens disponíveis no inventário. O adversário também utiliza itens e toma suas próprias decisões durante a partida.
 
