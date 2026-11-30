@@ -148,9 +148,9 @@ classDiagram
     Jogo --> RegrasJogo : aplica regras
     Jogo --> OponenteIA : controla decisões
     Jogo --> PersistenciaJogo : utiliza
-    Jogo --> Estatisticas : atualiza
     RegrasJogo --> EstadoJogo : altera estado
     RegrasJogo --> Item : utiliza
+    RegrasJogo --> Estatisticas : atualiza
     OponenteIA --> EstadoJogo : consulta estado
     OponenteIA --> RegrasJogo : aplica ações
     InterfaceConsole --> AcaoJogo : apresenta
